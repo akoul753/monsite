@@ -1,37 +1,44 @@
-# akoulmem-site
+# AKOULMEM NDOBAN GLORIA - Portfolio & CV
 
-This folder contains a deploy-ready static site for `AKOULMEM NDOBAN GLORIA`.
+**Live Site:** https://akoul753.github.io/monsite/
 
-Quick steps to deploy:
+A professional portfolio and CV website showcasing:
+- Academic journey in Information Technology & Communication Management
+- Professional experience and projects
+- Skills in project management, digital economy, and e-marketing
+- Contact information
 
-## GitHub Pages (recommended)
-1. Rename this folder to your project root or initialize a git repo inside it:
+## Structure
+- `index.html` - Home page with introduction and overview
+- `about.html` - Detailed biography and background
+- `Portfolio.html` - Projects, certificates, and experience
+- `Contact.html` - Contact form and professional networks
+- `style.css` - Styling for the entire site
+- `image/` - Profile photos and media assets
 
+## Local Development
+
+To test locally, run:
 ```bash
-cd "d:\Gloria Akoulmem\akoulmem-site"
-git init
-git add .
-git commit -m "Initial site"
-# create a repo on GitHub (via web or gh CLI), then push
-git remote add origin https://github.com/<your-username>/<repo>.git
-git branch -M main
-git push -u origin main
-```
-2. In the repository Settings → Pages, set Source to `main` branch and root (`/`). GitHub Pages will serve `index.html`.
-
-## Netlify
-- Drag-and-drop the folder to the Netlify Sites dashboard, or connect your Git repo and deploy.
-
-## Local testing
-Run a simple local server:
-
-```bash
-# Python 3
 python -m http.server 8000
-# then open http://localhost:8000 in your browser
+```
+Then open `http://localhost:8000` in your browser.
+
+## Deployment
+
+The site is deployed via **GitHub Pages** on the `gh-pages` branch. To update:
+
+```bash
+git add .
+git commit -m "Your update message"
+git push origin gh-pages
 ```
 
-Notes:
-- The contact form currently posts to `#`. Replace `action` with your form endpoint or integrate with a form service.
-- Add your `image/gloria.jpg` into `image/` next to this `index.html`.
-- Consider adding HTTPS hosting and a Content Security Policy on the server.
+Changes will be live within seconds at https://akoul753.github.io/monsite/
+
+## Features
+- Responsive design for mobile and desktop
+- French language content
+- Professional CV presentation
+- Social network links (update with your profiles)
+- Contact form (integrate with form service for submissions)
