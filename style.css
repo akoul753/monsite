@@ -1,0 +1,9 @@
+/* Minimal placeholder styles */
+body{font-family:Arial,Helvetica,sans-serif;line-height:1.5;margin:0;padding:0;color:#222}
+header{background:#f4f4f4;padding:1rem}
+.logo h1{margin:0}
+main{padding:1rem}
+footer{text-align:center;padding:1rem;background:#f9f9f9;margin-top:2rem}
+img{max-width:100%;height:auto;display:block}
+nav ul{list-style:none;padding:0;display:flex;gap:1rem}
+nav a{text-decoration:none;color:#0366d6}
